@@ -2,7 +2,7 @@
 
 **A Holt-Winters forecast missed 2025 sales by 2.8% on average. I turned it into a monthly bean order for 2026, from 89 kg in February to 126 kg in December.**
 
-[Interactive case study (Indonesian)](https://prixanss.github.io/#karya-forecast) · [Slide deck (PDF)](https://prixanss.github.io/berkas/forecast.pdf)
+[Interactive case study (Indonesian)](https://diaznaufalargani.github.io/#karya-forecast) · [Slide deck (PDF)](https://diaznaufalargani.github.io/berkas/forecast.pdf)
 
 ![Beans to order per month in 2026, lowest in February at 89 kg and highest in December at 126 kg](images/bean-order.png)
 
